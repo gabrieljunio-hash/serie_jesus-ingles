@@ -1,0 +1,6 @@
+saida/*
+!saida/.gitkeep
+episodios/*/mix.wav
+episodios/*/tempos.json
+__pycache__/
+*.pyc

@@ -1,0 +1,14 @@
+{"titulo":["THE NIGHT HE","DISAPPEARED"],
+"frases":[
+[0.00,2.37,"A king wants a child dead."],[2.98,3.52,"And you are"],[3.77,6.62,"the last person who will see that child tonight."],
+[7.11,8.97,"You guard the gate of Bethlehem."],[9.63,12.26,"Days ago, strangers came from the East."],[12.79,13.94,"They followed a star,"],[14.32,15.98,"looking for a newborn king."],
+[16.69,18.64,"But Judea already had a king."],[19.19,20.61,"His name was Herod."],[21.15,23.05,"And Herod did not share."],
+[23.71,24.18,"Tonight,"],[24.62,25.78,"long after dark,"],[26.13,27.14,"a door opens."],[27.73,29.01,"A man leads a donkey."],[29.59,30.38,"Behind him,"],[30.75,32.88,"a young mother holds something close."],
+[33.52,34.37,"The man whispers,"],[34.83,35.32,"\"Please."],[35.80,36.56,"Open the gate.\""],[37.18,38.62,"He says he had a dream."],[39.17,39.70,"A warning."],[40.64,42.30,"Then the blanket moves,"],[42.55,44.60,"and a tiny hand reaches out."],
+[45.23,46.15,"You lift the bar."],[46.56,48.79,"They disappear down the road to Egypt."],
+[49.36,49.65,"Then,"],[50.01,50.56,"behind you,"],[51.01,51.45,"metal."],[52.05,53.16,"Herod's soldiers."],[53.58,56.54,"One steps so close you can feel his breath."],[57.11,58.60,"\"Did anyone leave tonight?\""],
+[59.16,59.76,"Behind him,"],[60.12,61.68,"fresh tracks point south."],[62.33,63.58,"He's about to turn around."],[64.23,64.88,"What do you say?"],[65.55,66.89,"Follow for Part Two."]],
+"inicio":0.3,
+"pausas":[[6.9,0.9],[16.35,0.3],[33.2,0.5],[40.15,0.8],[44.9,1.1],[49.05,2.0],[53.35,0.4],[56.8,0.7],[58.9,1.4],[63.9,1.2]],
+"fim":3.8,"fimAudio":67.16,
+"chaves":["KING","CHILD","DEAD","BETHLEHEM","STAR","HEROD","DONKEY","MOTHER","DREAM","WARNING","HAND","EGYPT","METAL","SOLDIERS","TONIGHT","TRACKS","FOLLOW","SAY"]}
